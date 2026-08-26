@@ -45,7 +45,7 @@ I engineer nanosecond-level performance speedups and zero-copy abstractions for 
 
 ### 📬 Identity & Verification
 
-* **Organization** : Floria Laboratoire Inc.
+* **Research Lab** : CORTEX Vector Labs *(Independent Hardware Performance & Systems Research)*
 * **PGP Key ID** : [`436844C9C02BAC57`](https://github.com/cortex-labs01.gpg) *(GitHub Verified Signatures)*
 * **Fingerprint** : `EDAB 4D6F D972 9508 4DEA AD1E 4368 44C9 C02B AC57`
 * **Contact** : `cortex.vector.labs@proton.me`
